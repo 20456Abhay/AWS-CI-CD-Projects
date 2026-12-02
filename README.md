@@ -126,10 +126,6 @@ git push  →  GitHub Actions  →  Build image  →  Push to ECR  →  EC2 pull
 
 The app is then available at `http://<EC2-public-IP>:5000/predictdata`.
 
-## Screenshots
-
-_Add screenshots here: the prediction form, the successful GitHub Actions run, and the ECR repository._
-
 ## Future Improvements
 
 - Use a production WSGI server (Gunicorn) instead of the Flask development server
@@ -140,4 +136,4 @@ _Add screenshots here: the prediction form, the successful GitHub Actions run, a
 ## Author
 
 **Abhay Singh**
-GitHub: [Z0ROOOO](https://github.com/Z0ROOOO)
+GitHub: [Z0ROOOO](https://github.com/20456Abhay)
