@@ -136,4 +136,4 @@ The app is then available at `http://<EC2-public-IP>:5000/predictdata`.
 ## Author
 
 **Abhay Singh**
-GitHub: [Z0ROOOO](https://github.com/20456Abhay)
+GitHub: [20456Abhay](https://github.com/20456Abhay)
